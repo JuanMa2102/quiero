@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.db
+*.sqlite3
+.env
+jwt_secret.txt
+
+# Local deploy / backup artifacts
+*.tar.gz
+quiero-deploy.tar.gz
+quiero-migrar-neon.txt
+quiero-transfer.txt
+
+# Flutter
+mobile/.dart_tool/
+mobile/.packages
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+

@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: quiero-api
+    runtime: docker
+    plan: free
+    region: virginia
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: CORS_ORIGINS
+        value: https://api-quiero.teiva.mx
+      - key: RATE_LIMIT_AUTH_PER_MINUTE
+        value: "20"
+      - key: RATE_LIMIT_API_PER_MINUTE
+        value: "120"
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET_KEY
+        sync: false
